@@ -214,6 +214,9 @@ params:
     - name: WEB
       description: "Client Portal and Website"
       category: "Core Platform"
+    - name: MON
+      description: "Customer monitoring & logs"
+      category: "Core Platform"
 
   # What date format to use?
   #
