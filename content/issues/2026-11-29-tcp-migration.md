@@ -1,13 +1,13 @@
 ---
 section: issue
 title: TCP migration
-date: 2026-11-30T23:00:00.000Z
+date: 2026-12-02T23:00:00.000Z
 resolved: false
 draft: false
 informational: false
 pin: false
 severity: notice
-resolvedWhen: 2026-12-01T06:00:00.000Z
+resolvedWhen: 2026-12-03T06:00:00.000Z
 affected:
   - LAX1
   - DAL1
@@ -23,6 +23,8 @@ affected:
   - NY1
   - LU1
 ---
+**Update** Due to a customer requesting more notice with the shopping and US holidays (fair) we are re-scheduling to Thursday.
+
 On Tuesday we will be conducting a necessary update to our TCP migiation system.
 
 If you are using PROXY (v2) or SYNPROXY on your services a connection interruption may occur to a percentage of connections. If you are using SYNPROXY rules you may wish to disable them in advance to reduce disruption.
