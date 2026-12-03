@@ -2,12 +2,12 @@
 section: issue
 title: TCP migration
 date: 2026-12-02T23:00:00.000Z
-resolved: false
+resolved: true
 draft: false
 informational: false
 pin: false
 severity: notice
-resolvedWhen: 2026-12-03T06:00:00.000Z
+resolvedWhen: 2026-12-03T01:26:00.000Z
 affected:
   - LAX1
   - DAL1
@@ -23,6 +23,12 @@ affected:
   - NY1
   - LU1
 ---
+**Update** Maintenance wrapping up. Thank you for your patience.
+
+We expect this to be the only maintenence of this severity this year.
+
+**Update** JP-1 has been restarted. While not planned as part of the upgrade we opted to perform this to prevent future issue.
+
 **Update** The core of the update is going out now. If you experience any issue outside of a single reset please do open a support ticket and let us know.
 
 The secondary portion of the update wll go out shortly (no interruption expected). Expect completion within an hour or 2.
