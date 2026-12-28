@@ -11,3 +11,5 @@ affected:
   - CHI1
 ---
 We are aware of an interruption in Chicago. It is being investigated.
+
+*Update* network provider has been ticketed. Does not appear to be a problem on our end.
